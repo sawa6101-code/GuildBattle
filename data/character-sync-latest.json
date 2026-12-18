@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:14:28.660548+00:00",
+  "generated_at": "2026-12-18T12:37:41.284109+00:00",
   "count": 0,
   "records": [],
   "errors": [
     {
       "source": "paranavi-ssr",
-      "error": "HTTPSConnectionPool(host='www.gaming.kyuzitu.net', port=443): Max retries exceeded with url: /paranoizu/ssrkyaraitiran/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gaming.kyuzitu.net', port=443) at 0x7b74ac693b60>, 'Connection to www.gaming.kyuzitu.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='www.gaming.kyuzitu.net', port=443): Max retries exceeded with url: /paranoizu/ssrkyaraitiran/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gaming.kyuzitu.net', port=443) at 0x7f016758fb60>, 'Connection to www.gaming.kyuzitu.net timed out. (connect timeout=20)'))"
     },
     {
       "source": "paranavi-performance",
-      "error": "HTTPSConnectionPool(host='www.gaming.kyuzitu.net', port=443): Max retries exceeded with url: /paranoizu/category/character-seinou-hyouka/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gaming.kyuzitu.net', port=443) at 0x7b74ac697ed0>, 'Connection to www.gaming.kyuzitu.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='www.gaming.kyuzitu.net', port=443): Max retries exceeded with url: /paranoizu/category/character-seinou-hyouka/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gaming.kyuzitu.net', port=443) at 0x7f0167593ed0>, 'Connection to www.gaming.kyuzitu.net timed out. (connect timeout=20)'))"
     }
   ],
   "source_priority": [
