@@ -1,18 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T19:47:07.193125+00:00",
+  "generated_at": "2027-01-02T06:00:22.910004+00:00",
   "count": 0,
   "records": [],
-  "errors": [
-    {
-      "source": "paranavi-ssr",
-      "error": "507 Server Error: Insufficient Storage for url: https://www.gaming.kyuzitu.net/paranoizu/ssrkyaraitiran/"
-    },
-    {
-      "source": "paranavi-performance",
-      "error": "507 Server Error: Insufficient Storage for url: https://www.gaming.kyuzitu.net/paranoizu/category/character-seinou-hyouka/"
-    }
-  ],
+  "errors": [],
   "source_priority": [
     "game_server",
     "public_api",
